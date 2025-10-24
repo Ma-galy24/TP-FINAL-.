@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5912E203-FD51-4804-8463-BF7D255613D7}|ProgramFinal\\ProgramFinal.vbproj|d:\\trabajos tps\\laboratorio de programaci\u00F3n\\tp final\\visual studio - net\\programfinal\\programfinal\\ingresar.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5912E203-FD51-4804-8463-BF7D255613D7}|ProgramFinal\\ProgramFinal.vbproj|solutionrelative:programfinal\\ingresar.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5912E203-FD51-4804-8463-BF7D255613D7}|ProgramFinal\\ProgramFinal.vbproj|D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\programfinal\\ingresar.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{5912E203-FD51-4804-8463-BF7D255613D7}|ProgramFinal\\ProgramFinal.vbproj|solutionrelative:programfinal\\ingresar.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5912E203-FD51-4804-8463-BF7D255613D7}|ProgramFinal\\ProgramFinal.vbproj|D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\programfinal\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{5912E203-FD51-4804-8463-BF7D255613D7}|ProgramFinal\\ProgramFinal.vbproj|solutionrelative:programfinal\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5912E203-FD51-4804-8463-BF7D255613D7}|ProgramFinal\\ProgramFinal.vbproj|D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\programfinal\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5912E203-FD51-4804-8463-BF7D255613D7}|ProgramFinal\\ProgramFinal.vbproj|solutionrelative:programfinal\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.vb [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\Form1.vb",
+              "RelativeDocumentMoniker": "ProgramFinal\\Form1.vb",
+              "ToolTip": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\Form1.vb [Dise\u00F1o]",
+              "RelativeToolTip": "ProgramFinal\\Form1.vb [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-21T01:30:38.8Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\Form1.vb",
+              "RelativeDocumentMoniker": "ProgramFinal\\Form1.vb",
+              "ToolTip": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\Form1.vb",
+              "RelativeToolTip": "ProgramFinal\\Form1.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-21T01:32:41.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Ingresar.vb [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\Ingresar.vb",
+              "RelativeDocumentMoniker": "ProgramFinal\\Ingresar.vb",
+              "ToolTip": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\Ingresar.vb [Dise\u00F1o]",
+              "RelativeToolTip": "ProgramFinal\\Ingresar.vb [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-21T01:43:44.383Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Ingresar.vb",
+              "DocumentMoniker": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\Ingresar.vb",
+              "RelativeDocumentMoniker": "ProgramFinal\\Ingresar.vb",
+              "ToolTip": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\Ingresar.vb",
+              "RelativeToolTip": "ProgramFinal\\Ingresar.vb",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwCEAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-21T01:44:23.13Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
